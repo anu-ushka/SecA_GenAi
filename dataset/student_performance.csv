@@ -1,0 +1,501 @@
+StudentID,MathScore,ReadingScore,WritingScore,WklyStudyHours,NrSiblings,ParentEduc,ParentMaritalStatus,PracticeSport,IsFirstChild,TransportMeans,StudentPerformanceScore
+1001,78,97,73,26.0,,Master Degree,Divorced,Never,No,Private,82.2
+1002,91,46,67,14.0,1.0,Bachelor Degree,Single,Sometimes,Yes,Private,70.3
+1003,68,96,70,4.0,0.0,Associate Degree,Divorced,Never,No,Private,77.0
+1004,54,75,47,22.0,3.0,Associate Degree,Divorced,Regularly,Yes,Private,58.2
+1005,82,84,78,23.0,3.0,Some College,Divorced,Never,Yes,School Bus,81.4
+1006,47,59,65,25.0,2.0,High School,Divorced,Regularly,No,Private,56.0
+1007,60,40,97,1.0,3.0,Bachelor Degree,Widowed,Never,Yes,School Bus,65.1
+1008,78,47,73,22.0,4.0,Some College,Widowed,Regularly,Yes,Private,67.2
+1009,97,85,93,23.0,4.0,Bachelor Degree,Married,Regularly,No,School Bus,92.2
+1010,58,55,93,19.0,2.0,High School,Single,Sometimes,Yes,School Bus,67.6
+1011,62,53,42,8.0,4.0,High School,Divorced,Regularly,No,Private,53.3
+1012,50,51,98,15.0,1.0,Some College,Married,Sometimes,Yes,School Bus,64.7
+1013,50,90,89,21.0,2.0,High School,Married,Sometimes,Yes,Private,73.7
+1014,63,62,51,15.0,1.0,Master Degree,Married,Sometimes,Yes,School Bus,59.1
+1015,92,54,40,9.0,0.0,Associate Degree,Widowed,Never,Yes,Private,65.0
+1016,75,67,93,21.0,1.0,Some College,Divorced,Never,No,School Bus,78.0
+1017,79,73,83,9.0,0.0,Bachelor Degree,Divorced,Never,Yes,Private,78.4
+1018,63,41,44,10.0,0.0,Master Degree,Single,Never,No,Private,50.7
+1019,42,71,69,20.0,1.0,Some College,Divorced,Regularly,Yes,School Bus,58.8
+1020,61,62,69,25.0,2.0,High School,Divorced,Regularly,Yes,School Bus,63.7
+1021,92,61,98,21.0,4.0,High School,Married,Never,Yes,School Bus,84.5
+1022,41,90,96,26.0,4.0,High School,Single,Regularly,Yes,School Bus,72.2
+1023,63,64,56,9.0,,High School,Divorced,Regularly,No,Private,61.2
+1024,83,97,87,3.0,,Bachelor Degree,Widowed,Sometimes,No,School Bus,88.4
+1025,69,61,86,20.0,2.0,Master Degree,Divorced,Sometimes,No,Private,71.7
+1026,77,97,62,25.0,3.0,Associate Degree,Married,Sometimes,No,School Bus,78.5
+1027,41,97,54,26.0,1.0,Bachelor Degree,Widowed,Sometimes,Yes,Private,61.7
+1028,99,61,76,11.0,0.0,Bachelor Degree,Married,Regularly,No,Private,80.7
+1029,60,88,60,6.0,4.0,,Divorced,Never,No,Private,68.4
+1030,72,91,53,2.0,2.0,Associate Degree,Widowed,Regularly,Yes,Private,72.0
+1031,51,81,41,,1.0,High School,Single,Regularly,Yes,School Bus,57.0
+1032,97,45,50,18.0,2.0,Bachelor Degree,Single,Regularly,Yes,School Bus,67.3
+1033,61,54,90,27.0,,,Widowed,Sometimes,Yes,Private,67.6
+1034,83,93,78,2.0,1.0,,Widowed,Sometimes,No,School Bus,84.5
+1035,64,82,77,27.0,0.0,Associate Degree,Married,Sometimes,No,School Bus,73.3
+1036,88,99,99,17.0,2.0,Master Degree,Widowed,Never,Yes,Private,94.6
+1037,66,76,73,11.0,2.0,Some College,Married,Regularly,Yes,School Bus,71.1
+1038,98,72,77,27.0,4.0,Some College,Divorced,Never,Yes,School Bus,83.9
+1039,81,47,89,12.0,4.0,Associate Degree,Married,Sometimes,No,School Bus,73.2
+1040,67,92,73,27.0,0.0,High School,Widowed,Never,No,Private,76.3
+1041,99,99,57,19.0,,Master Degree,Widowed,Regularly,Yes,School Bus,86.4
+1042,55,83,69,22.0,3.0,Some College,Divorced,Regularly,Yes,Private,67.6
+1043,54,83,54,24.0,4.0,Associate Degree,Widowed,Sometimes,No,School Bus,62.7
+1044,86,44,66,25.0,1.0,Some College,Widowed,Sometimes,Yes,School Bus,67.4
+1045,90,78,90,7.0,2.0,Master Degree,Single,Never,Yes,School Bus,86.4
+1046,83,43,73,20.0,0.0,,Single,Sometimes,No,Private,68.0
+1047,94,45,91,6.0,,Bachelor Degree,Divorced,Sometimes,Yes,Private,78.4
+1048,91,84,96,21.0,2.0,Associate Degree,Married,Regularly,No,School Bus,90.4
+1049,96,71,77,24.0,3.0,Master Degree,Single,Sometimes,Yes,Private,82.8
+1050,42,91,72,1.0,4.0,Bachelor Degree,Married,Sometimes,Yes,School Bus,65.7
+1051,76,69,63,17.0,0.0,Bachelor Degree,Widowed,Regularly,No,Private,70.0
+1052,90,86,54,29.0,2.0,Some College,Single,Regularly,No,Private,78.0
+1053,46,74,99,11.0,0.0,Some College,Divorced,Never,Yes,School Bus,70.3
+1054,60,94,69,22.0,1.0,Bachelor Degree,Divorced,Sometimes,No,School Bus,72.9
+1055,48,79,94,26.0,3.0,Some College,Divorced,Regularly,Yes,School Bus,71.1
+1056,78,91,81,28.0,1.0,Master Degree,Single,Never,Yes,School Bus,82.8
+1057,57,55,90,18.0,0.0,High School,Married,Never,No,Private,66.3
+1058,43,52,56,21.0,0.0,Master Degree,Widowed,Sometimes,Yes,Private,49.6
+1059,64,89,44,17.0,4.0,Bachelor Degree,Married,Sometimes,Yes,Private,65.5
+1060,99,99,68,7.0,2.0,Bachelor Degree,Married,Never,No,School Bus,89.7
+1061,53,81,43,17.0,2.0,Master Degree,Widowed,Regularly,No,School Bus,58.4
+1062,89,69,49,20.0,1.0,,Widowed,Never,Yes,Private,71.0
+1063,97,58,95,9.0,3.0,Some College,Single,Sometimes,No,School Bus,84.7
+1064,48,56,56,17.0,2.0,Bachelor Degree,Single,Regularly,No,Private,52.8
+1065,65,95,49,20.0,4.0,Associate Degree,Single,Regularly,No,Private,69.2
+1066,92,58,56,22.0,1.0,Some College,Single,Never,No,Private,71.0
+1067,41,67,99,22.0,1.0,Master Degree,Single,Sometimes,Yes,Private,66.2
+1068,59,97,59,28.0,4.0,Some College,Widowed,Never,Yes,Private,70.4
+1069,67,94,63,29.0,,Master Degree,Married,Never,Yes,School Bus,73.9
+1070,86,65,44,8.0,4.0,Bachelor Degree,Single,Never,No,School Bus,67.1
+1071,99,76,73,17.0,3.0,Some College,Single,Regularly,No,School Bus,84.3
+1072,46,65,45,7.0,4.0,Master Degree,Married,Regularly,No,Private,51.4
+1073,83,92,92,1.0,4.0,Bachelor Degree,Single,Sometimes,No,Private,88.4
+1074,47,62,41,13.0,0.0,Associate Degree,Married,Sometimes,No,Private,49.7
+1075,86,48,52,23.0,1.0,Master Degree,Married,Never,No,Private,64.4
+1076,74,51,82,19.0,4.0,Associate Degree,Widowed,Never,No,School Bus,69.5
+1077,53,92,82,27.0,4.0,Associate Degree,Divorced,Never,Yes,School Bus,73.4
+1078,56,40,87,24.0,2.0,High School,Widowed,Sometimes,Yes,Private,60.5
+1079,75,97,50,19.0,1.0,,Divorced,Regularly,No,Private,74.1
+1080,89,97,90,29.0,2.0,Master Degree,Divorced,Regularly,No,Private,91.7
+1081,79,40,86,17.0,1.0,Associate Degree,Divorced,Never,No,School Bus,69.4
+1082,43,86,96,13.0,2.0,High School,Single,Never,Yes,School Bus,71.8
+1083,41,73,62,29.0,4.0,Bachelor Degree,Widowed,Never,Yes,School Bus,56.9
+1084,45,71,94,16.0,4.0,Master Degree,Divorced,Never,No,Private,67.5
+1085,93,93,55,8.0,0.0,Associate Degree,Married,Sometimes,No,Private,81.6
+1086,81,87,70,19.0,2.0,Some College,Single,Regularly,Yes,School Bus,79.5
+1087,43,64,50,18.0,3.0,High School,Widowed,Never,Yes,Private,51.4
+1088,93,79,93,1.0,0.0,,Divorced,Sometimes,Yes,School Bus,88.8
+1089,68,84,55,14.0,2.0,Some College,Married,Never,Yes,Private,68.9
+1090,57,92,47,19.0,2.0,Associate Degree,Widowed,Never,No,School Bus,64.5
+1091,65,40,43,15.0,0.0,Master Degree,Widowed,Regularly,Yes,Private,50.9
+1092,83,55,79,18.0,4.0,,Single,Never,Yes,School Bus,73.4
+1093,73,78,43,2.0,2.0,Master Degree,Widowed,Regularly,No,School Bus,65.5
+1094,49,44,95,22.0,4.0,High School,Single,Regularly,Yes,School Bus,61.3
+1095,75,61,64,28.0,0.0,Master Degree,Divorced,Regularly,Yes,School Bus,67.5
+1096,53,68,42,17.0,4.0,Some College,Single,Sometimes,Yes,School Bus,54.2
+1097,70,94,71,18.0,1.0,Associate Degree,Married,Sometimes,No,School Bus,77.5
+1098,87,42,42,6.0,3.0,Bachelor Degree,Single,Regularly,Yes,Private,60.0
+1099,54,51,66,19.0,2.0,Some College,Married,Never,No,Private,56.7
+1100,47,65,68,4.0,,Some College,Single,Regularly,No,Private,58.7
+1101,53,55,71,1.0,4.0,Master Degree,Widowed,Never,Yes,School Bus,59.0
+1102,62,90,89,8.0,2.0,High School,Divorced,Regularly,Yes,School Bus,78.5
+1103,99,76,97,,4.0,Associate Degree,Married,Never,Yes,Private,91.5
+1104,96,61,90,23.0,1.0,High School,Single,Sometimes,Yes,School Bus,83.7
+1105,79,96,58,,0.0,Associate Degree,Single,Never,No,School Bus,77.8
+1106,60,68,60,3.0,2.0,Associate Degree,Single,Regularly,Yes,School Bus,62.4
+1107,55,53,44,10.0,1.0,High School,Widowed,Sometimes,Yes,School Bus,51.1
+1108,84,67,57,10.0,1.0,Some College,Widowed,Never,Yes,School Bus,70.8
+1109,57,44,67,19.0,2.0,Associate Degree,Married,Never,No,Private,56.1
+1110,86,86,81,14.0,4.0,High School,Married,Never,Yes,Private,84.5
+1111,92,88,61,2.0,1.0,Associate Degree,Widowed,Never,Yes,Private,81.5
+1112,63,69,60,28.0,3.0,Bachelor Degree,Married,Never,No,Private,63.9
+1113,65,85,45,1.0,1.0,Some College,Divorced,Sometimes,No,Private,65.0
+1114,64,91,40,23.0,4.0,Master Degree,Divorced,Sometimes,Yes,School Bus,64.9
+1115,99,44,44,23.0,4.0,Associate Degree,Widowed,Sometimes,Yes,School Bus,66.0
+1116,99,51,80,28.0,3.0,Bachelor Degree,Married,Sometimes,Yes,School Bus,78.9
+1117,99,55,51,18.0,1.0,Master Degree,Single,Regularly,Yes,School Bus,71.4
+1118,84,65,65,7.0,4.0,Master Degree,Divorced,Sometimes,Yes,Private,72.6
+1119,80,65,85,29.0,2.0,Associate Degree,Widowed,Never,No,Private,77.0
+1120,68,87,73,8.0,0.0,High School,Married,Never,No,Private,75.2
+1121,54,60,88,1.0,0.0,Associate Degree,Widowed,Sometimes,Yes,School Bus,66.0
+1122,84,78,53,25.0,0.0,Bachelor Degree,Single,Never,Yes,Private,72.9
+1123,40,75,65,23.0,1.0,Master Degree,Divorced,Sometimes,No,School Bus,58.0
+1124,64,72,84,3.0,3.0,Associate Degree,Widowed,Never,Yes,Private,72.4
+1125,46,69,66,24.0,4.0,High School,Widowed,Regularly,Yes,Private,58.9
+1126,48,76,48,23.0,2.0,Associate Degree,Widowed,Regularly,Yes,School Bus,56.4
+1127,63,62,65,27.0,2.0,Some College,Single,Sometimes,Yes,School Bus,63.3
+1128,40,97,96,29.0,1.0,High School,Widowed,Sometimes,Yes,Private,73.9
+1129,83,49,86,8.0,0.0,Bachelor Degree,Single,Sometimes,No,Private,73.7
+1130,47,93,96,22.0,1.0,Master Degree,Single,Never,Yes,School Bus,75.5
+1131,63,44,61,25.0,3.0,Associate Degree,Single,Sometimes,Yes,Private,56.7
+1132,50,75,86,15.0,3.0,High School,Divorced,Regularly,Yes,Private,68.3
+1133,90,73,95,5.0,4.0,Some College,Divorced,Never,No,School Bus,86.4
+1134,56,91,69,3.0,4.0,High School,Widowed,Sometimes,No,Private,70.4
+1135,47,70,82,19.0,3.0,Some College,Widowed,Never,No,School Bus,64.4
+1136,74,49,87,1.0,3.0,Bachelor Degree,Divorced,Never,No,Private,70.4
+1137,74,97,56,28.0,,Master Degree,Married,Sometimes,Yes,School Bus,75.5
+1138,72,58,65,15.0,1.0,Bachelor Degree,Divorced,Never,No,Private,65.7
+1139,98,97,75,8.0,3.0,Associate Degree,Single,Regularly,Yes,School Bus,90.8
+1140,44,71,40,2.0,2.0,High School,Divorced,Regularly,Yes,Private,50.9
+1141,81,40,47,3.0,0.0,Some College,Single,Never,No,School Bus,58.5
+1142,78,95,88,24.0,3.0,Some College,Widowed,Sometimes,No,Private,86.1
+1143,97,44,74,,0.0,High School,Married,Never,No,Private,74.2
+1144,80,84,91,24.0,1.0,High School,Widowed,Regularly,No,Private,84.5
+1145,67,43,54,14.0,,Associate Degree,Single,Never,No,Private,55.9
+1146,46,55,86,11.0,1.0,Bachelor Degree,Single,Never,Yes,Private,60.7
+1147,48,63,95,16.0,2.0,Some College,Single,Regularly,No,Private,66.6
+1148,47,55,61,4.0,1.0,Associate Degree,Married,Never,No,Private,53.6
+1149,51,94,53,20.0,1.0,Bachelor Degree,Divorced,Never,No,Private,64.5
+1150,73,41,65,5.0,4.0,Associate Degree,Widowed,Sometimes,Yes,Private,61.0
+1151,72,88,67,22.0,3.0,Some College,Widowed,Sometimes,No,School Bus,75.3
+1152,87,67,62,21.0,3.0,High School,Divorced,Regularly,Yes,School Bus,73.5
+1153,94,71,53,14.0,2.0,,Widowed,Regularly,No,Private,74.8
+1154,62,66,63,23.0,2.0,Bachelor Degree,Married,Regularly,No,School Bus,63.5
+1155,63,59,41,16.0,3.0,Master Degree,Widowed,Sometimes,Yes,Private,55.2
+1156,76,63,84,18.0,4.0,Bachelor Degree,Single,Regularly,No,Private,74.5
+1157,74,51,65,7.0,3.0,Master Degree,Divorced,Regularly,Yes,School Bus,64.4
+1158,83,89,53,10.0,4.0,Associate Degree,Married,Regularly,Yes,Private,75.8
+1159,79,74,98,7.0,2.0,Associate Degree,Divorced,Sometimes,Yes,Private,83.2
+1160,61,99,95,,0.0,Some College,Married,Never,No,School Bus,82.6
+1161,66,72,90,23.0,2.0,Master Degree,Single,Regularly,No,School Bus,75.0
+1162,74,72,46,21.0,2.0,Some College,Divorced,Never,No,Private,65.0
+1163,40,90,42,,1.0,High School,Widowed,Regularly,Yes,School Bus,55.6
+1164,74,82,86,16.0,1.0,Master Degree,Married,Never,No,School Bus,80.0
+1165,76,76,62,29.0,1.0,Bachelor Degree,Divorced,Sometimes,Yes,Private,71.8
+1166,86,51,85,19.0,1.0,High School,Widowed,Sometimes,No,School Bus,75.2
+1167,53,42,82,4.0,4.0,High School,Divorced,Regularly,Yes,School Bus,58.4
+1168,42,40,86,29.0,3.0,Bachelor Degree,Divorced,Never,Yes,Private,54.6
+1169,40,72,99,28.0,0.0,High School,Divorced,Sometimes,Yes,School Bus,67.3
+1170,44,79,84,18.0,2.0,Master Degree,Married,Regularly,No,School Bus,66.5
+1171,65,49,57,2.0,4.0,Some College,Widowed,Regularly,Yes,Private,57.8
+1172,94,82,97,1.0,0.0,High School,Single,Sometimes,Yes,Private,91.3
+1173,53,83,77,15.0,4.0,Master Degree,Married,Sometimes,Yes,Private,69.2
+1174,78,68,74,5.0,4.0,Associate Degree,Married,Regularly,Yes,School Bus,73.8
+1175,66,52,90,20.0,2.0,Master Degree,Married,Never,Yes,Private,69.0
+1176,48,51,54,11.0,3.0,Some College,Single,Never,Yes,Private,50.7
+1177,54,70,64,10.0,1.0,Master Degree,Widowed,Never,No,School Bus,61.8
+1178,54,85,94,2.0,3.0,Bachelor Degree,Widowed,Regularly,No,Private,75.3
+1179,65,41,76,3.0,2.0,Some College,Widowed,Sometimes,Yes,Private,61.1
+1180,81,90,67,23.0,2.0,Associate Degree,Divorced,Regularly,No,Private,79.5
+1181,99,89,49,,2.0,Bachelor Degree,Divorced,Sometimes,No,Private,81.0
+1182,52,74,78,12.0,0.0,Master Degree,Divorced,Never,Yes,School Bus,66.4
+1183,90,62,96,20.0,3.0,Some College,Single,Never,Yes,Private,83.4
+1184,71,56,56,,3.0,Associate Degree,Divorced,Sometimes,Yes,Private,62.0
+1185,78,65,78,5.0,4.0,Bachelor Degree,Single,Sometimes,No,School Bus,74.1
+1186,88,47,61,6.0,4.0,Associate Degree,Widowed,Regularly,Yes,Private,67.6
+1187,91,68,65,9.0,4.0,Master Degree,Divorced,Never,No,School Bus,76.3
+1188,71,65,83,2.0,2.0,Associate Degree,Divorced,Regularly,Yes,School Bus,72.8
+1189,43,49,64,21.0,3.0,High School,Married,Regularly,No,School Bus,51.1
+1190,69,65,56,12.0,2.0,Bachelor Degree,Single,Regularly,Yes,Private,63.9
+1191,76,73,52,3.0,0.0,Associate Degree,Widowed,Never,Yes,School Bus,67.9
+1192,62,90,59,20.0,4.0,Master Degree,Married,Regularly,No,School Bus,69.5
+1193,78,80,64,26.0,2.0,,Married,Regularly,No,School Bus,74.4
+1194,84,46,43,22.0,2.0,,Widowed,Regularly,No,Private,60.3
+1195,54,43,49,,0.0,Master Degree,Married,Regularly,No,Private,49.2
+1196,82,97,42,,1.0,Some College,Single,Regularly,No,Private,74.5
+1197,68,92,80,17.0,3.0,Some College,Single,Regularly,No,Private,78.8
+1198,75,89,84,10.0,1.0,Some College,Divorced,Never,Yes,Private,81.9
+1199,52,84,57,24.0,4.0,High School,Married,Regularly,No,Private,63.1
+1200,71,50,86,27.0,2.0,Associate Degree,Divorced,Sometimes,Yes,Private,69.2
+1201,46,68,75,14.0,0.0,High School,Married,Regularly,Yes,School Bus,61.3
+1202,98,95,86,23.0,0.0,Master Degree,Single,Regularly,No,School Bus,93.5
+1203,90,75,61,17.0,3.0,High School,Single,Never,Yes,School Bus,76.8
+1204,61,64,73,18.0,1.0,Master Degree,Single,Never,No,School Bus,65.5
+1205,67,60,86,,3.0,Master Degree,Married,Sometimes,No,Private,70.6
+1206,41,96,47,17.0,2.0,Bachelor Degree,Single,Sometimes,Yes,School Bus,59.3
+1207,81,75,79,14.0,3.0,Some College,Married,Never,Yes,School Bus,78.6
+1208,84,49,88,9.0,0.0,Master Degree,Divorced,Never,No,School Bus,74.7
+1209,96,76,83,8.0,0.0,Bachelor Degree,Married,Regularly,No,School Bus,86.1
+1210,92,48,58,2.0,4.0,Some College,Divorced,Never,Yes,Private,68.6
+1211,45,63,81,,4.0,Master Degree,Married,Sometimes,Yes,Private,61.2
+1212,67,74,80,25.0,2.0,Master Degree,Divorced,Regularly,Yes,Private,73.0
+1213,67,88,76,7.0,,High School,Single,Sometimes,Yes,School Bus,76.0
+1214,83,74,45,9.0,3.0,High School,Divorced,Regularly,No,Private,68.9
+1215,83,87,91,22.0,2.0,Some College,Single,Never,No,School Bus,86.6
+1216,59,75,65,22.0,,Master Degree,Single,Sometimes,No,Private,65.6
+1217,69,57,73,11.0,3.0,Associate Degree,Divorced,Regularly,No,Private,66.6
+1218,50,88,98,14.0,4.0,High School,Married,Regularly,Yes,Private,75.8
+1219,97,78,95,4.0,3.0,Some College,Married,Never,Yes,Private,90.7
+1220,94,71,98,26.0,1.0,Master Degree,Widowed,Never,No,Private,88.3
+1221,67,63,84,26.0,2.0,Master Degree,Married,Never,No,School Bus,70.9
+1222,64,62,45,,3.0,Associate Degree,Widowed,Sometimes,No,Private,57.7
+1223,78,71,76,13.0,0.0,Some College,Married,Regularly,No,School Bus,75.3
+1224,72,76,96,2.0,0.0,Master Degree,Married,Never,No,School Bus,80.4
+1225,40,51,72,23.0,3.0,High School,Single,Sometimes,No,School Bus,52.9
+1226,96,88,92,5.0,3.0,Associate Degree,Widowed,Sometimes,No,School Bus,92.4
+1227,66,94,61,11.0,3.0,Some College,Married,Sometimes,No,School Bus,72.9
+1228,96,52,60,6.0,0.0,Associate Degree,Widowed,Never,No,Private,72.0
+1229,91,62,45,18.0,,High School,Single,Never,Yes,Private,68.5
+1230,52,64,45,21.0,3.0,Some College,Single,Regularly,No,Private,53.5
+1231,80,74,94,10.0,4.0,Associate Degree,Widowed,Regularly,Yes,Private,82.4
+1232,42,80,87,4.0,4.0,Bachelor Degree,Single,Never,Yes,School Bus,66.9
+1233,78,69,43,9.0,1.0,High School,Divorced,Sometimes,No,Private,64.8
+1234,45,56,69,,2.0,High School,Divorced,Sometimes,No,Private,55.5
+1235,47,88,50,,4.0,High School,Single,Sometimes,Yes,School Bus,60.2
+1236,66,59,69,17.0,0.0,Bachelor Degree,Divorced,Regularly,Yes,School Bus,64.8
+1237,48,87,70,5.0,4.0,Bachelor Degree,Married,Sometimes,No,Private,66.3
+1238,76,64,63,25.0,1.0,Master Degree,Widowed,Regularly,Yes,Private,68.5
+1239,72,61,94,6.0,1.0,Associate Degree,Married,Regularly,No,School Bus,75.3
+1240,90,52,48,26.0,2.0,Master Degree,Widowed,Sometimes,No,Private,66.0
+1241,81,98,94,12.0,4.0,Associate Degree,Single,Sometimes,No,Private,90.0
+1242,83,58,42,23.0,0.0,Bachelor Degree,Married,Never,Yes,Private,63.2
+1243,63,88,90,21.0,0.0,Bachelor Degree,Single,Never,Yes,Private,78.6
+1244,54,75,70,10.0,3.0,Master Degree,Single,Sometimes,No,School Bus,65.1
+1245,98,51,79,22.0,0.0,Some College,Widowed,Regularly,Yes,School Bus,78.2
+1246,93,80,76,21.0,2.0,Master Degree,Widowed,Regularly,Yes,School Bus,84.0
+1247,71,58,75,27.0,2.0,Associate Degree,Widowed,Regularly,Yes,Private,68.3
+1248,71,51,63,25.0,0.0,Master Degree,Married,Regularly,Yes,Private,62.6
+1249,63,48,70,6.0,0.0,High School,Divorced,Regularly,Yes,Private,60.6
+1250,80,46,45,,3.0,Associate Degree,Widowed,Never,Yes,Private,59.3
+1251,91,67,41,8.0,0.0,Associate Degree,Widowed,Sometimes,Yes,Private,68.8
+1252,88,53,59,2.0,3.0,Some College,Married,Never,No,School Bus,68.8
+1253,88,70,67,12.0,3.0,Bachelor Degree,Widowed,Regularly,Yes,Private,76.3
+1254,97,91,50,13.0,0.0,Associate Degree,Married,Regularly,Yes,Private,81.1
+1255,91,58,43,25.0,1.0,Bachelor Degree,Single,Regularly,Yes,School Bus,66.7
+1256,51,97,54,,1.0,Master Degree,Widowed,Regularly,Yes,Private,65.7
+1257,78,86,45,7.0,3.0,High School,Widowed,Sometimes,Yes,School Bus,70.5
+1258,41,55,93,10.0,0.0,Some College,Single,Regularly,Yes,School Bus,60.8
+1259,42,92,88,13.0,1.0,Bachelor Degree,Single,Sometimes,Yes,School Bus,70.8
+1260,88,44,69,17.0,0.0,Associate Degree,Single,Regularly,Yes,School Bus,69.1
+1261,76,74,95,26.0,0.0,Bachelor Degree,Widowed,Sometimes,No,School Bus,81.1
+1262,88,51,77,21.0,0.0,Associate Degree,Divorced,Never,Yes,Private,73.6
+1263,95,64,90,28.0,4.0,Bachelor Degree,Divorced,Regularly,Yes,School Bus,84.2
+1264,56,91,96,26.0,0.0,Associate Degree,Divorced,Sometimes,Yes,School Bus,78.5
+1265,98,98,41,14.0,4.0,Master Degree,Widowed,Never,Yes,Private,80.9
+1266,88,60,54,2.0,3.0,Associate Degree,Single,Regularly,No,Private,69.4
+1267,41,75,50,28.0,1.0,Associate Degree,Widowed,Regularly,No,School Bus,53.9
+1268,41,92,47,22.0,1.0,High School,Single,Regularly,No,Private,58.1
+1269,67,62,65,11.0,1.0,Associate Degree,Widowed,Sometimes,No,Private,64.9
+1270,93,55,90,1.0,1.0,High School,Widowed,Sometimes,No,School Bus,80.7
+1271,62,96,84,19.0,,Some College,Single,Never,No,School Bus,78.8
+1272,76,78,83,21.0,1.0,High School,Divorced,Sometimes,No,Private,78.7
+1273,71,84,44,4.0,1.0,Master Degree,Single,Sometimes,No,School Bus,66.8
+1274,72,92,45,19.0,3.0,,Married,Regularly,No,School Bus,69.9
+1275,40,81,65,26.0,0.0,,Married,Regularly,No,Private,59.8
+1276,58,97,93,29.0,2.0,,Single,Regularly,No,School Bus,80.2
+1277,41,78,43,21.0,4.0,Bachelor Degree,Widowed,Regularly,No,School Bus,52.7
+1278,92,53,58,11.0,2.0,Bachelor Degree,Married,Regularly,No,School Bus,70.1
+1279,83,70,59,8.0,2.0,High School,Married,Regularly,No,School Bus,71.9
+1280,65,97,72,11.0,0.0,High School,Widowed,Regularly,No,School Bus,76.7
+1281,71,44,59,4.0,0.0,Some College,Widowed,Never,No,Private,59.3
+1282,45,74,88,17.0,0.0,Some College,Divorced,Never,Yes,Private,66.6
+1283,71,62,51,27.0,1.0,Associate Degree,Widowed,Never,No,School Bus,62.3
+1284,94,68,86,7.0,3.0,Some College,Single,Never,Yes,Private,83.8
+1285,43,82,40,8.0,1.0,Associate Degree,Single,Regularly,No,School Bus,53.8
+1286,94,50,65,3.0,3.0,Master Degree,Divorced,Never,No,School Bus,72.1
+1287,50,57,53,22.0,3.0,High School,Married,Regularly,Yes,School Bus,53.0
+1288,95,86,77,2.0,2.0,Master Degree,Married,Never,No,School Bus,86.9
+1289,98,51,76,23.0,2.0,Some College,Widowed,Sometimes,Yes,School Bus,77.3
+1290,56,48,50,15.0,3.0,Master Degree,Single,Never,Yes,Private,51.8
+1291,77,49,75,24.0,3.0,Master Degree,Married,Never,Yes,Private,68.0
+1292,63,97,52,22.0,1.0,,Divorced,Regularly,No,School Bus,69.9
+1293,44,83,82,22.0,1.0,Some College,Divorced,Never,No,Private,67.1
+1294,91,56,42,5.0,2.0,Master Degree,Single,Sometimes,No,School Bus,65.8
+1295,73,77,72,24.0,0.0,Associate Degree,Divorced,Regularly,Yes,Private,73.9
+1296,45,46,45,1.0,3.0,Some College,Divorced,Regularly,Yes,School Bus,45.3
+1297,61,85,89,26.0,1.0,Master Degree,Single,Never,No,Private,76.6
+1298,50,52,95,4.0,2.0,Some College,Widowed,Regularly,No,School Bus,64.1
+1299,87,79,49,15.0,1.0,Bachelor Degree,Widowed,Regularly,No,School Bus,73.2
+1300,55,81,44,20.0,3.0,Associate Degree,Divorced,Regularly,No,Private,59.5
+1301,72,48,62,19.0,3.0,Master Degree,Widowed,Regularly,No,Private,61.8
+1302,48,89,49,3.0,4.0,Bachelor Degree,Widowed,Regularly,Yes,School Bus,60.6
+1303,99,66,83,20.0,,Bachelor Degree,Divorced,Regularly,Yes,Private,84.3
+1304,98,97,41,11.0,4.0,Some College,Widowed,Sometimes,Yes,School Bus,80.6
+1305,45,41,52,17.0,2.0,Bachelor Degree,Divorced,Never,No,Private,45.9
+1306,55,44,79,27.0,,Associate Degree,Married,Sometimes,Yes,Private,58.9
+1307,68,68,41,13.0,2.0,Associate Degree,Single,Regularly,Yes,School Bus,59.9
+1308,42,76,59,11.0,3.0,High School,Single,Regularly,Yes,Private,57.3
+1309,59,77,40,2.0,4.0,Associate Degree,Widowed,Never,Yes,Private,58.7
+1310,99,58,76,9.0,4.0,Bachelor Degree,Widowed,Sometimes,Yes,School Bus,79.8
+1311,98,47,48,26.0,4.0,Associate Degree,Widowed,Never,No,Private,67.7
+1312,75,87,56,2.0,2.0,Some College,Single,Sometimes,Yes,School Bus,72.9
+1313,58,84,48,21.0,3.0,High School,Married,Regularly,No,School Bus,62.8
+1314,65,40,50,9.0,1.0,,Married,Never,No,School Bus,53.0
+1315,42,61,54,9.0,1.0,High School,Single,Never,No,School Bus,51.3
+1316,58,91,63,8.0,2.0,Bachelor Degree,Married,Regularly,No,School Bus,69.4
+1317,59,56,77,17.0,4.0,Some College,Single,Never,No,Private,63.5
+1318,71,46,94,1.0,0.0,High School,Married,Sometimes,Yes,School Bus,70.4
+1319,46,64,74,25.0,2.0,Master Degree,Divorced,Sometimes,Yes,School Bus,59.8
+1320,91,84,69,29.0,2.0,Bachelor Degree,Divorced,Sometimes,No,Private,82.3
+1321,80,43,70,11.0,3.0,Master Degree,Single,Sometimes,No,Private,65.9
+1322,72,75,88,8.0,1.0,,Married,Regularly,No,Private,77.7
+1323,79,45,44,10.0,2.0,Master Degree,Widowed,Never,Yes,School Bus,58.3
+1324,78,99,99,25.0,2.0,Master Degree,Married,Sometimes,No,School Bus,90.6
+1325,57,70,83,7.0,4.0,High School,Divorced,Regularly,Yes,School Bus,68.7
+1326,79,58,89,,4.0,Some College,Divorced,Never,No,Private,75.7
+1327,40,83,53,3.0,0.0,Master Degree,Married,Never,Yes,School Bus,56.8
+1328,50,93,92,18.0,3.0,Master Degree,Married,Regularly,No,Private,75.5
+1329,67,78,95,,0.0,Some College,Widowed,Regularly,Yes,School Bus,78.7
+1330,96,66,50,12.0,4.0,Master Degree,Widowed,Sometimes,No,Private,73.2
+1331,64,49,48,12.0,1.0,Master Degree,Married,Never,Yes,School Bus,54.7
+1332,89,65,73,19.0,4.0,Master Degree,Married,Never,Yes,School Bus,77.0
+1333,62,58,51,6.0,3.0,Associate Degree,Married,Regularly,Yes,School Bus,57.5
+1334,70,78,74,2.0,4.0,Some College,Married,Never,Yes,Private,73.6
+1335,69,42,74,12.0,3.0,Master Degree,Single,Sometimes,Yes,Private,62.4
+1336,81,84,40,19.0,3.0,Some College,Married,Never,Yes,School Bus,69.6
+1337,74,52,79,5.0,,Bachelor Degree,Widowed,Regularly,Yes,School Bus,68.9
+1338,46,89,61,12.0,3.0,Bachelor Degree,Divorced,Regularly,No,School Bus,63.4
+1339,99,67,99,27.0,3.0,Master Degree,Single,Sometimes,No,Private,89.4
+1340,55,97,68,27.0,1.0,Some College,Married,Sometimes,No,School Bus,71.5
+1341,65,59,47,17.0,0.0,Some College,Divorced,Never,No,School Bus,57.8
+1342,87,67,50,,2.0,Some College,Single,Never,No,School Bus,69.9
+1343,96,47,80,17.0,0.0,Associate Degree,Divorced,Regularly,Yes,School Bus,76.5
+1344,91,80,76,10.0,3.0,Bachelor Degree,Married,Sometimes,Yes,Private,83.2
+1345,99,78,53,25.0,1.0,Some College,Married,Sometimes,Yes,Private,78.9
+1346,88,40,99,23.0,4.0,Some College,Widowed,Sometimes,Yes,School Bus,76.9
+1347,41,42,69,17.0,1.0,Associate Degree,Married,Never,Yes,School Bus,49.7
+1348,40,52,74,,3.0,Associate Degree,Married,Sometimes,No,Private,53.8
+1349,87,67,60,12.0,1.0,Some College,Single,Regularly,No,Private,72.9
+1350,51,96,76,16.0,1.0,High School,Widowed,Regularly,No,School Bus,72.0
+1351,44,99,44,24.0,3.0,Some College,Single,Never,No,Private,60.5
+1352,76,88,58,19.0,1.0,Some College,Divorced,Never,Yes,Private,74.2
+1353,71,64,98,8.0,2.0,Associate Degree,Married,Sometimes,Yes,School Bus,77.0
+1354,98,95,53,21.0,2.0,Associate Degree,Divorced,Never,Yes,Private,83.6
+1355,94,72,65,17.0,1.0,Some College,Single,Regularly,No,Private,78.7
+1356,48,77,43,23.0,4.0,Some College,Married,Sometimes,Yes,School Bus,55.2
+1357,80,92,64,5.0,3.0,Some College,Married,Regularly,No,School Bus,78.8
+1358,74,45,84,22.0,2.0,Associate Degree,Single,Sometimes,Yes,Private,68.3
+1359,58,97,81,16.0,4.0,Some College,Single,Never,Yes,School Bus,76.6
+1360,87,83,64,6.0,1.0,Some College,Single,Sometimes,No,Private,78.9
+1361,55,84,57,8.0,4.0,Master Degree,Single,Sometimes,Yes,School Bus,64.3
+1362,42,71,79,25.0,0.0,High School,Single,Regularly,Yes,Private,61.8
+1363,59,84,47,18.0,2.0,Bachelor Degree,Married,Regularly,No,School Bus,62.9
+1364,63,86,78,25.0,1.0,High School,Single,Sometimes,Yes,Private,74.4
+1365,93,60,79,12.0,3.0,Master Degree,Married,Never,No,Private,78.9
+1366,95,55,53,15.0,1.0,Bachelor Degree,Married,Never,Yes,Private,70.4
+1367,72,93,71,27.0,3.0,Some College,Single,Regularly,Yes,School Bus,78.0
+1368,63,60,90,26.0,1.0,Master Degree,Single,Never,Yes,School Bus,70.2
+1369,91,50,77,9.0,4.0,Some College,Widowed,Regularly,Yes,Private,74.5
+1370,50,99,72,13.0,4.0,Associate Degree,Married,Never,Yes,Private,71.3
+1371,88,76,62,26.0,4.0,Master Degree,Single,Sometimes,Yes,School Bus,76.6
+1372,47,75,54,15.0,0.0,Associate Degree,Single,Regularly,Yes,School Bus,57.5
+1373,75,74,72,10.0,3.0,,Single,Regularly,Yes,School Bus,73.8
+1374,77,58,64,16.0,4.0,Master Degree,Widowed,Sometimes,No,School Bus,67.4
+1375,79,59,56,7.0,0.0,Associate Degree,Widowed,Regularly,No,School Bus,66.1
+1376,59,96,72,17.0,3.0,Bachelor Degree,Divorced,Never,Yes,School Bus,74.0
+1377,74,57,86,23.0,,High School,Married,Never,Yes,Private,72.5
+1378,87,86,94,26.0,0.0,Some College,Divorced,Regularly,No,School Bus,88.8
+1379,64,80,41,21.0,2.0,Master Degree,Single,Never,Yes,Private,61.9
+1380,74,88,53,22.0,0.0,Some College,Widowed,Regularly,Yes,School Bus,71.9
+1381,64,53,92,26.0,0.0,Associate Degree,Widowed,Sometimes,No,School Bus,69.1
+1382,68,54,79,7.0,3.0,Some College,Divorced,Regularly,Yes,Private,67.1
+1383,57,70,79,14.0,1.0,Associate Degree,Widowed,Sometimes,Yes,Private,67.5
+1384,85,40,90,15.0,2.0,Some College,Single,Never,No,School Bus,73.0
+1385,57,92,78,21.0,4.0,High School,Widowed,Sometimes,Yes,Private,73.8
+1386,41,93,90,7.0,4.0,High School,Divorced,Never,Yes,Private,71.3
+1387,93,93,45,9.0,0.0,High School,Single,Regularly,No,Private,78.6
+1388,74,42,45,19.0,3.0,High School,Divorced,Never,Yes,Private,55.7
+1389,55,55,42,16.0,3.0,High School,Widowed,Regularly,No,School Bus,51.1
+1390,80,62,46,8.0,4.0,High School,Divorced,Regularly,Yes,Private,64.4
+1391,75,96,90,18.0,2.0,Associate Degree,Divorced,Sometimes,Yes,School Bus,85.8
+1392,72,50,47,27.0,,Master Degree,Married,Sometimes,No,School Bus,57.9
+1393,43,51,81,23.0,2.0,Some College,Widowed,Sometimes,No,School Bus,56.8
+1394,72,49,91,29.0,1.0,High School,Widowed,Sometimes,Yes,School Bus,70.8
+1395,53,71,54,18.0,4.0,,Divorced,Never,No,Private,58.7
+1396,60,55,86,20.0,1.0,Associate Degree,Married,Never,No,Private,66.3
+1397,87,47,68,7.0,3.0,,Widowed,Never,Yes,School Bus,69.3
+1398,59,77,72,,0.0,Master Degree,Single,Regularly,Yes,School Bus,68.3
+1399,95,51,91,,,Some College,Divorced,Never,Yes,School Bus,80.6
+1400,47,63,69,27.0,4.0,Master Degree,Widowed,Never,No,School Bus,58.4
+1401,46,67,78,10.0,3.0,Bachelor Degree,Single,Never,No,Private,61.9
+1402,42,92,66,7.0,,Associate Degree,Widowed,Sometimes,No,School Bus,64.2
+1403,56,47,75,17.0,3.0,Bachelor Degree,Single,Never,No,Private,59.0
+1404,72,97,68,14.0,0.0,High School,Divorced,Regularly,Yes,School Bus,78.3
+1405,87,67,77,24.0,0.0,High School,Widowed,Sometimes,No,School Bus,78.0
+1406,51,75,96,3.0,3.0,Master Degree,Widowed,Regularly,Yes,School Bus,71.7
+1407,98,65,72,12.0,3.0,Some College,Married,Never,No,School Bus,80.3
+1408,90,47,76,,0.0,Bachelor Degree,Divorced,Sometimes,Yes,Private,72.9
+1409,61,97,66,13.0,2.0,Some College,Single,Regularly,Yes,Private,73.3
+1410,94,99,94,2.0,4.0,Master Degree,Widowed,Never,Yes,Private,95.5
+1411,61,89,72,3.0,4.0,High School,Widowed,Regularly,No,School Bus,72.7
+1412,85,67,43,5.0,3.0,Some College,Single,Regularly,Yes,School Bus,67.0
+1413,69,67,61,11.0,4.0,Some College,Divorced,Regularly,Yes,Private,66.0
+1414,77,76,41,8.0,0.0,High School,Married,Never,No,Private,65.9
+1415,77,80,49,26.0,0.0,Bachelor Degree,Married,Never,Yes,School Bus,69.5
+1416,84,75,44,23.0,3.0,High School,Widowed,Regularly,No,School Bus,69.3
+1417,90,66,98,23.0,3.0,Some College,Single,Sometimes,No,Private,85.2
+1418,93,93,49,12.0,3.0,Bachelor Degree,Widowed,Sometimes,Yes,School Bus,79.8
+1419,47,56,72,7.0,2.0,,Single,Never,Yes,School Bus,57.2
+1420,66,48,93,15.0,4.0,High School,Married,Never,No,Private,68.7
+1421,66,72,77,24.0,3.0,Some College,Divorced,Never,Yes,School Bus,71.1
+1422,73,92,52,17.0,1.0,Master Degree,Single,Never,No,Private,72.4
+1423,60,59,70,4.0,1.0,Some College,Married,Never,No,School Bus,62.7
+1424,69,52,86,29.0,0.0,Associate Degree,Widowed,Sometimes,No,Private,69.0
+1425,72,67,75,22.0,4.0,Master Degree,Single,Never,Yes,School Bus,71.4
+1426,67,87,84,25.0,3.0,,Divorced,Regularly,No,Private,78.1
+1427,86,68,63,13.0,1.0,Master Degree,Widowed,Regularly,Yes,Private,73.7
+1428,72,52,91,18.0,4.0,Bachelor Degree,Widowed,Sometimes,Yes,Private,71.7
+1429,44,85,95,1.0,0.0,Bachelor Degree,Married,Regularly,Yes,Private,71.6
+1430,99,74,54,16.0,2.0,Master Degree,Single,Sometimes,Yes,School Bus,78.0
+1431,87,45,68,13.0,4.0,Bachelor Degree,Widowed,Sometimes,No,School Bus,68.7
+1432,58,57,47,10.0,4.0,Bachelor Degree,Divorced,Regularly,Yes,Private,54.4
+1433,43,90,44,12.0,2.0,Associate Degree,Single,Never,No,School Bus,57.4
+1434,74,44,68,2.0,4.0,Some College,Divorced,Regularly,No,School Bus,63.2
+1435,88,86,86,23.0,0.0,Some College,Widowed,Regularly,Yes,School Bus,86.8
+1436,56,64,43,3.0,0.0,Associate Degree,Divorced,Sometimes,No,School Bus,54.5
+1437,83,41,51,10.0,2.0,Master Degree,Married,Regularly,No,School Bus,60.8
+1438,67,49,84,2.0,3.0,High School,Divorced,Sometimes,Yes,Private,66.7
+1439,69,95,41,27.0,1.0,High School,Single,Never,No,Private,68.4
+1440,68,69,66,23.0,,High School,Divorced,Never,No,Private,67.7
+1441,85,89,70,13.0,4.0,Associate Degree,Divorced,Never,No,Private,81.7
+1442,92,98,90,13.0,1.0,Associate Degree,Married,Regularly,No,School Bus,93.2
+1443,45,84,90,18.0,2.0,Bachelor Degree,Divorced,Sometimes,Yes,School Bus,70.2
+1444,74,44,75,3.0,2.0,High School,Divorced,Never,No,Private,65.3
+1445,99,94,75,27.0,1.0,Master Degree,Widowed,Sometimes,No,School Bus,90.3
+1446,80,95,65,7.0,0.0,Master Degree,Widowed,Sometimes,No,School Bus,80.0
+1447,76,72,82,14.0,1.0,High School,Single,Never,No,Private,76.6
+1448,63,93,66,20.0,4.0,High School,Widowed,Never,Yes,School Bus,72.9
+1449,68,40,44,29.0,0.0,High School,Widowed,Sometimes,No,Private,52.4
+1450,88,57,59,17.0,2.0,Associate Degree,Widowed,Never,Yes,Private,70.0
+1451,85,71,50,29.0,1.0,Associate Degree,Widowed,Sometimes,No,School Bus,70.3
+1452,92,86,49,21.0,3.0,Associate Degree,Married,Sometimes,Yes,School Bus,77.3
+1453,70,88,79,12.0,3.0,Some College,Widowed,Never,Yes,Private,78.1
+1454,74,50,77,25.0,4.0,Master Degree,Married,Regularly,Yes,Private,67.7
+1455,99,60,45,16.0,3.0,Master Degree,Married,Never,Yes,School Bus,71.1
+1456,72,65,47,24.0,1.0,,Widowed,Regularly,Yes,Private,62.4
+1457,91,64,62,12.0,1.0,Associate Degree,Divorced,Sometimes,No,Private,74.2
+1458,60,61,86,15.0,3.0,Some College,Married,Sometimes,No,Private,68.1
+1459,71,98,65,25.0,1.0,Some College,Divorced,Regularly,No,School Bus,77.3
+1460,62,66,85,10.0,4.0,Master Degree,Divorced,Sometimes,Yes,Private,70.1
+1461,72,88,82,25.0,0.0,Associate Degree,Widowed,Regularly,No,School Bus,79.8
+1462,42,52,51,7.0,4.0,Bachelor Degree,Single,Regularly,Yes,Private,47.7
+1463,57,72,65,20.0,4.0,Associate Degree,Widowed,Sometimes,Yes,School Bus,63.9
+1464,64,73,52,5.0,1.0,High School,Single,Regularly,No,Private,63.1
+1465,81,80,79,,0.0,Associate Degree,Single,Never,No,School Bus,80.1
+1466,70,74,57,17.0,1.0,High School,Widowed,Never,Yes,School Bus,67.3
+1467,93,40,64,3.0,2.0,High School,Widowed,Sometimes,Yes,School Bus,68.4
+1468,97,60,72,13.0,1.0,,Single,Sometimes,No,Private,78.4
+1469,42,87,86,14.0,1.0,Master Degree,Widowed,Regularly,No,Private,68.7
+1470,79,94,79,24.0,1.0,,Single,Regularly,No,Private,83.5
+1471,85,45,99,18.0,0.0,High School,Divorced,Regularly,No,School Bus,77.2
+1472,63,67,82,4.0,1.0,Associate Degree,Widowed,Regularly,Yes,Private,69.9
+1473,89,56,51,18.0,0.0,Master Degree,Divorced,Never,No,School Bus,67.7
+1474,71,44,83,5.0,3.0,Master Degree,Married,Never,No,Private,66.5
+1475,86,70,75,25.0,2.0,Some College,Divorced,Sometimes,No,School Bus,77.9
+1476,61,44,87,16.0,0.0,Master Degree,Divorced,Regularly,Yes,School Bus,63.7
+1477,62,77,43,1.0,3.0,Bachelor Degree,Single,Regularly,Yes,School Bus,60.8
+1478,41,42,44,21.0,,High School,Divorced,Sometimes,Yes,Private,42.2
+1479,66,92,95,14.0,0.0,Some College,Widowed,Regularly,Yes,Private,82.5
+1480,81,62,76,15.0,2.0,Bachelor Degree,Single,Regularly,No,Private,73.8
+1481,41,76,47,9.0,4.0,Associate Degree,Married,Regularly,Yes,School Bus,53.3
+1482,65,92,81,15.0,4.0,High School,Widowed,Regularly,No,School Bus,77.9
+1483,56,76,88,17.0,0.0,Master Degree,Married,Regularly,No,Private,71.6
+1484,79,49,67,25.0,1.0,High School,Divorced,Sometimes,No,Private,66.4
+1485,72,49,70,24.0,3.0,Associate Degree,Widowed,Regularly,No,Private,64.5
+1486,48,58,97,4.0,,Some College,Widowed,Sometimes,Yes,School Bus,65.7
+1487,82,56,48,12.0,1.0,Some College,Married,Regularly,Yes,School Bus,64.0
+1488,93,60,93,27.0,0.0,Some College,Widowed,Never,Yes,School Bus,83.1
+1489,87,53,90,26.0,0.0,Master Degree,Widowed,Never,No,School Bus,77.7
+1490,78,48,68,5.0,0.0,Bachelor Degree,Widowed,Never,No,School Bus,66.0
+1491,68,85,53,29.0,0.0,Bachelor Degree,Divorced,Never,No,Private,68.6
+1492,81,40,79,5.0,4.0,High School,Married,Sometimes,No,School Bus,68.1
+1493,94,90,80,11.0,0.0,Master Degree,Widowed,Sometimes,No,School Bus,88.6
+1494,65,84,61,28.0,,Some College,Single,Regularly,Yes,School Bus,69.5
+1495,74,52,50,6.0,4.0,Some College,Single,Never,No,School Bus,60.2
+1496,89,43,62,7.0,0.0,Associate Degree,Single,Sometimes,Yes,School Bus,67.1
+1497,64,40,40,24.0,2.0,Associate Degree,Single,Regularly,No,Private,49.6
+1498,63,88,85,14.0,3.0,Some College,Divorced,Regularly,No,School Bus,77.1
+1499,52,79,76,24.0,1.0,Some College,Widowed,Sometimes,Yes,School Bus,67.3
+1500,99,71,60,11.0,4.0,Master Degree,Married,Never,Yes,School Bus,78.9
